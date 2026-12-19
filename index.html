@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adarsh Kumar Bandhve — Website &amp; Graphic Designer</title>
+<meta name="description" content="Adarsh Kumar Bandhve — Website designer. Posters, thumbnails, logos and banners.">
+<style>
+:root{
+  --bg:#12141a;--text:#f1ece4;--muted:#a59f94;
+  --glass:rgba(255,255,255,.06);--border:rgba(255,255,255,.12);
+  --a:#e8c88a;--b:#b8894a;--c:#7f8fb0;
+  --sh1:rgba(0,0,0,.55);--sh2:rgba(255,255,255,.05);--btntext:#1a1408;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){
+  --bg:#ebe6dd;--text:#23201a;--muted:#6e675a;
+  --glass:rgba(255,255,255,.5);--border:rgba(255,255,255,.85);
+  --sh1:rgba(150,135,110,.45);--sh2:rgba(255,255,255,.9);--a:#9a6b22;--b:#c79a52;--c:#5b6b8c;--btntext:#fff}}
+:root[data-theme="light"]{--bg:#ebe6dd;--text:#23201a;--muted:#6e675a;--glass:rgba(255,255,255,.5);--border:rgba(255,255,255,.85);--sh1:rgba(150,135,110,.45);--sh2:rgba(255,255,255,.9);--a:#9a6b22;--b:#c79a52;--c:#5b6b8c;--btntext:#fff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;min-height:100vh}
+.orb{position:fixed;border-radius:50%;filter:blur(110px);opacity:.28;z-index:-1;animation:float 16s ease-in-out infinite}
+.o1{width:380px;height:380px;background:var(--b);top:-80px;left:-80px}
+.o2{width:320px;height:320px;background:var(--c);bottom:5%;right:-60px;animation-delay:-5s}
+@keyframes float{50%{transform:translate(40px,-40px) scale(1.12)}}
+.glass{background:var(--glass);border:1px solid var(--border);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:24px;box-shadow:12px 12px 30px var(--sh1),-8px -8px 24px var(--sh2)}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:50%;transform:translateX(-50%);z-index:10;display:flex;gap:4px;padding:8px;margin-top:12px;border-radius:999px;max-width:94vw;overflow-x:auto}
+nav a,.btn{font:inherit;color:var(--text);text-decoration:none;cursor:pointer;border:0;background:none}
+nav a{padding:8px 14px;border-radius:999px;font-size:.9rem;white-space:nowrap;transition:.25s}
+nav a:hover{background:linear-gradient(135deg,var(--a),var(--b));color:var(--btntext)}
+section{max-width:1050px;margin:auto;padding:100px 20px 20px}
+h1{font-size:clamp(2.3rem,7vw,4.4rem);line-height:1.1}
+h2{font-size:1.9rem;margin-bottom:24px}
+h2 span,h1 span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{color:var(--a);letter-spacing:.3em;font-size:.8rem;text-transform:uppercase}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.hero p{color:var(--muted);max-width:560px}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.btn{padding:13px 26px;border-radius:16px;font-weight:600;background:var(--glass);border:1px solid var(--border);box-shadow:6px 6px 16px var(--sh1),-4px -4px 12px var(--sh2);transition:.25s;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{box-shadow:inset 4px 4px 10px var(--sh1),inset -3px -3px 8px var(--sh2);transform:none}
+.btn.p{background:linear-gradient(135deg,var(--a),var(--b));color:var(--btntext);border:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{padding:26px;transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.card h3{margin:10px 0 6px}.card p{color:var(--muted);font-size:.95rem}
+.ic{font-size:2rem}
+.thumb{height:130px;border-radius:16px;margin-bottom:14px;display:grid;place-items:center;font-size:2.4rem;background:linear-gradient(135deg,var(--b),var(--c));box-shadow:inset 4px 4px 12px rgba(0,0,0,.25)}
+.t2{background:linear-gradient(135deg,var(--c),var(--a))}.t3{background:linear-gradient(135deg,var(--a),var(--b))}
+.about{padding:30px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.av{width:140px;height:140px;border-radius:50%;display:grid;place-items:center;font-size:3.6rem;font-weight:700;color:var(--btntext);background:linear-gradient(135deg,var(--a),var(--b));box-shadow:8px 8px 20px var(--sh1),-6px -6px 16px var(--sh2)}
+.stats{display:flex;gap:24px;margin-top:14px;flex-wrap:wrap}
+.stats b{display:block;font-size:1.6rem;color:var(--a)}
+.tl{border-left:2px solid var(--b);padding-left:24px;display:grid;gap:20px;margin-left:8px}
+.tl .card{position:relative}
+.tl .card::before{content:"";position:absolute;left:-35px;top:30px;width:20px;height:20px;border-radius:50%;background:var(--a);border:4px solid var(--bg)}
+.yr{color:var(--a);font-size:.85rem}
+.contact{text-align:center;padding:40px 24px}
+.contact .row{justify-content:center;margin-top:20px}
+footer{text-align:center;color:var(--muted);padding:40px 20px 70px;font-size:.85rem}
+#snd{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:11;width:52px;height:52px;border-radius:50%;padding:0;justify-content:center}
+@media(max-width:600px){.about{grid-template-columns:1fr;text-align:center;justify-items:center}.stats{justify-content:center}}
+.proj{display:block;color:inherit;text-decoration:none}.proj .go{color:var(--a);font-weight:600;margin-top:12px;display:inline-block}
+</style>
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div>
+
+<nav class="glass">
+  <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Journey</a><a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+  <div class="tag">Website Designer</div>
+  <h1>Hi, I’m <span>Adarsh Kumar Bandhve</span><br>I design <span id="role">websites</span></h1>
+  <p>Website, poster, thumbnail, logo aur banner — aapke business ko clean, premium aur professional look dene ke liye.</p>
+  <div class="row">
+    <a class="btn p" href="#work">View My Work</a>
+    <a class="btn" href="#contact">Hire Me</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About <span>Me</span></h2>
+  <div class="glass about">
+    <div class="av">A</div>
+    <div>
+      <p>Main Adarsh Kumar Bandhve hoon, ek website designer. Maine design khud seekha hai (self-study) aur pichle 1 saal mein alag-alag businesses ke liye kai demo projects banaye hain. Mera focus simple, modern aur business ke kaam aane wale design par hai.</p>
+      <div class="stats"><div><b>1 Year</b>Self-learning</div><div><b>5</b>Design services</div><div><b>7</b>Live demo projects</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>My <span>Services</span></h2>
+  <div class="grid">
+    <div class="glass card"><div class="ic">💻</div><h3>Website Design</h3><p>Responsive, fast aur modern websites aapke business ke liye.</p></div>
+    <div class="glass card"><div class="ic">🖼️</div><h3>Poster Design</h3><p>Offers, events aur promotions ke liye eye-catching posters.</p></div>
+    <div class="glass card"><div class="ic">▶️</div><h3>Thumbnail Design</h3><p>YouTube thumbnails jo clicks aur attention laayein.</p></div>
+    <div class="glass card"><div class="ic">✒️</div><h3>Logo Design</h3><p>Simple aur yaad rehne wala logo aapke brand ke liye.</p></div>
+    <div class="glass card"><div class="ic">🏷️</div><h3>Banner Design</h3><p>Social media aur ads ke liye banners.</p></div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>My <span>Work</span></h2>
+  <div class="grid">
+    <a class="glass card proj" href="https://adarshdesigner.github.io/PROJECT--05/" target="_blank" rel="noopener"><div class="thumb ">🏠</div><span class="yr">Real Estate Website</span><h3>Northline Estates</h3><p>Premium property discovery site with filters, budget options aur WhatsApp enquiry form.</p><span class="go">View Live ↗</span></a>
+    <a class="glass card proj" href="https://adarshdesigner.github.io/PROJECT--04/" target="_blank" rel="noopener"><div class="thumb t2">🧭</div><span class="yr">Travel Agency Website</span><h3>Wanderwild</h3><p>Destinations, tour packages aur trip enquiry wala adventure-style travel website.</p><span class="go">View Live ↗</span></a>
+    <a class="glass card proj" href="https://adarshdesigner.github.io/PROJECT--03/" target="_blank" rel="noopener"><div class="thumb t3">☕</div><span class="yr">Coffee Shop Website</span><h3>Sunday Theory</h3><p>Warm, colourful cafe website — menu tabs, gallery aur contact form ke saath.</p><span class="go">View Live ↗</span></a>
+    <a class="glass card proj" href="https://adarshdesigner.github.io/PROJECT--01/" target="_blank" rel="noopener"><div class="thumb ">🍽️</div><span class="yr">Restaurant Website</span><h3>MAISON</h3><p>Editorial fine-dining design — menu, reservation form aur seasonal storytelling.</p><span class="go">View Live ↗</span></a>
+    <a class="glass card proj" href="https://adarshdesigner.github.io/ironforge-fitness/" target="_blank" rel="noopener"><div class="thumb t2">🏋️</div><span class="yr">Gym Website</span><h3>IRONFORGE Fitness</h3><p>Bold dark design with interactive 3D barbell, memberships aur free trial booking.</p><span class="go">View Live ↗</span></a>
+    <a class="glass card proj" href="https://adarshdesigner.github.io/one-love-cafe-demo/" target="_blank" rel="noopener"><div class="thumb t3">🥐</div><span class="yr">Cafe Website</span><h3>One Love Cafe</h3><p>Cozy cafe concept — hero, menu highlights, gallery aur WhatsApp contact.</p><span class="go">View Live ↗</span></a>
+    <a class="glass card proj" href="https://adarshdesigner.github.io/adarsh-salon-website-/" target="_blank" rel="noopener"><div class="thumb ">💇</div><span class="yr">Salon Website</span><h3>Aura Beauty Salon</h3><p>Elegant beauty salon site — services, reviews aur appointment booking form.</p><span class="go">View Live ↗</span></a>
+  </div>
+  <p style="color:var(--muted);margin-top:16px;font-size:.9rem">Ye sab live demo projects hain (fictional brands) jo maine skill-building aur practice ke liye banaye hain. Kisi par bhi click karke poori website dekh sakte hain.</p>
+</section>
+
+<section id="experience">
+  <h2>My <span>Journey</span></h2>
+  <div class="tl">
+    <div class="glass card"><span class="yr">Today</span><h3>Open for freelance work</h3><p>Ab main real clients ke saath kaam karne ke liye ready hoon.</p></div>
+    <div class="glass card"><span class="yr">Last 1 Year</span><h3>Self-taught Designer</h3><p>Website design, poster, thumbnail, logo aur banner khud seekhe aur real estate, travel, cafe, restaurant, gym aur salon jaise 7 business types ke live demo projects banaye.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Get In <span>Touch</span></h2>
+  <div class="glass contact">
+    <p>Koi project hai? Seedha connect kijiye — ek click mein.</p>
+    <div class="row">
+      <a class="btn p" id="cCall" href="#">📞 Call</a>
+      <a class="btn" id="cWa" href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a class="btn" id="cMail" href="#">✉️ Gmail</a>
+      <a class="btn" id="cIg" href="#" target="_blank" rel="noopener">📸 Instagram</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Adarsh Kumar Bandhve · @adarsh._.crafts</footer>
+
+<button class="btn glass" id="snd" aria-label="Toggle sound" title="Sound on/off">🔊</button>
+
+<script>
+const ME={phone:"+918640070690",whatsapp:"918640070690",email:"adarshk1626@gmail.com",insta:"adarsh._.crafts"};
+cCall.href="tel:"+ME.phone;
+cWa.href="https://wa.me/"+ME.whatsapp+"?text="+encodeURIComponent("Hi Adarsh! Maine aapka portfolio dekha.");
+cMail.href="https://mail.google.com/mail/?view=cm&to="+ME.email+"&su="+encodeURIComponent("Portfolio enquiry");
+cMail.target="_blank";cMail.rel="noopener";
+cIg.href="https://instagram.com/"+ME.insta;
+
+let ctx,on=true;
+function beep(f=720,d=.12,type='sine'){
+  if(!on)return;
+  try{
+    ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();
+    const o=ctx.createOscillator(),g=ctx.createGain();
+    o.type=type;o.frequency.setValueAtTime(f,ctx.currentTime);
+    o.frequency.exponentialRampToValueAtTime(f*1.6,ctx.currentTime+d);
+    g.gain.setValueAtTime(.16,ctx.currentTime);
+    g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+d);
+    o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+d);
+  }catch(e){}
+}
+document.addEventListener('click',e=>{
+  if(e.target.closest('#snd'))return;
+  if(e.target.closest('a,button,.card'))beep(e.target.closest('.p')?880:620,.14,'triangle');
+});
+document.querySelectorAll('.btn,nav a').forEach(el=>el.addEventListener('mouseenter',()=>beep(1100,.05)));
+snd.addEventListener('click',()=>{on=!on;snd.textContent=on?'🔊':'🔇';if(on)beep(900,.15)});
+
+const roles=["websites","logos","posters","thumbnails","banners"];
+let ri=0,ci=0,del=false;const rl=document.getElementById('role');
+(function tick(){
+  const w=roles[ri];ci+=del?-1:1;rl.textContent=w.slice(0,ci)+"|";
+  let t=del?40:90;
+  if(!del&&ci===w.length){del=true;t=1400}
+  else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;t=300}
+  setTimeout(tick,t);
+})();
+</script>
+<script src="adarsh-portfolio-3d-effects.js" defer></script>
+</body>
+</html>
